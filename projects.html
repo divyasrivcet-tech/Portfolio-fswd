@@ -27,22 +27,22 @@
 
         <div class="project-card"
              onclick="showProject(1)">
-            <h3>Personal Portfolio</h3>
-            <p>HTML | CSS | JavaScript</p>
+            <h3>Agricultural Crop management System</h3>
+            <p>Java | Database management System | Software Engineering | Foundation of DataScience</p>
             <button>View Details</button>
         </div>
 
         <div class="project-card"
              onclick="showProject(2)">
-            <h3>Project 2</h3>
-            <p>Add your technologies</p>
+            <h3>Online Scholarship Application</h3>
+            <p>Figma | HTML | CSS | JavaScript </p>
             <button>View Details</button>
         </div>
 
         <div class="project-card"
              onclick="showProject(3)">
-            <h3>Project 3</h3>
-            <p>Add your technologies</p>
+            <h3>Online Placement Training using Multiple Agentic AI </h3>
+            <p>Figma AI | Java | Database Management System </p>
             <button>View Details</button>
         </div>
 
@@ -80,24 +80,24 @@ function showProject(number) {
     let description = "";
     let technology = "";
 
-    if (number === 1) {
-        title = "Personal Portfolio Website";
-        description = "Created a personal portfolio website to showcase my profile, education, skills and projects.";
-        technology = "HTML, CSS, JavaScript";
-    }
+if (number === 1) {
+    title = "Personal Portfolio Website";
+    description = "Developed an Agricultural Crop Management System to help farmers manage crop details, monitor agricultural activities and maintain crop-related information efficiently.";
+    technology = "HTML, CSS, JavaScript";
+}
 
     else if (number === 2) {
-        title = "Project 2";
-        description = "Add your project description here.";
-        technology = "Add your technologies";
+    title = "Project 2";
+    description = "Developed an online scholarship application system that helps students find suitable scholarships and apply easily based on their eligibility.";
+    technology = "Add your technologies";
+}
     }
 
-    else if (number === 3) {
-        title = "Project 3";
-        description = "Add your project description here.";
-        technology = "Add your technologies";
-    }
-
+else if (number === 3) {
+    title = "Project 3";
+    description = "Developed an AI-based placement training system using multiple intelligent agents to help students improve their coding, communication and interview preparation skills.";
+    technology = "Add your technologies";
+}
     document.getElementById("projectTitle").innerText = title;
 
     document.getElementById("projectDescription").innerText = description;
